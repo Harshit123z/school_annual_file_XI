@@ -4,8 +4,7 @@ while True:
     if input("Choice: ") == '2':
         break
 
-    marks = [int(x)
-             for x in input("Enter 3 marks (space separated): ").split()]
+    marks = [int(x)for x in input("Enter 3 marks (space separated): ").split()]
     avg = sum(marks) / len(marks)
 
     if avg >= 90:
